@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Convenio de Hostelería de Cádiz</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        background: #eef1f4;
+        color: #1f2328;
+      }
+
+      /* Cabecera arriba, mensajes en medio y caja de texto abajo */
+      .chat {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        height: 100dvh;
+        max-width: 760px;
+        margin: 0 auto;
+        background: #f8f9fb;
+        border-left: 1px solid #d8dde3;
+        border-right: 1px solid #d8dde3;
+      }
+
+      header {
+        padding: 12px 16px;
+        background: #1f3a5f;
+        color: #fff;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 18px;
+      }
+      header p {
+        margin: 2px 0 0;
+        font-size: 13px;
+        opacity: 0.85;
+      }
+
+      #mensajes {
+        flex: 1;
+        overflow-y: auto;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .burbuja {
+        max-width: 85%;
+        padding: 8px 12px;
+        border-radius: 8px;
+        line-height: 1.45;
+        white-space: pre-wrap; /* Respeta los saltos de línea de la respuesta */
+        overflow-wrap: anywhere;
+      }
+      .usuario {
+        align-self: flex-end;
+        background: #d6e6fb;
+      }
+      .asistente {
+        align-self: flex-start;
+        background: #fff;
+        border: 1px solid #e1e5ea;
+      }
+      .escribiendo {
+        color: #6b7280;
+        font-style: italic;
+      }
+
+      /* Preguntas de ejemplo para empezar */
+      #ejemplos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 0 16px 12px;
+      }
+      #ejemplos button {
+        padding: 6px 10px;
+        font-size: 14px;
+        background: #fff;
+        color: #1f3a5f;
+        border: 1px solid #b9c6d6;
+        border-radius: 16px;
+        cursor: pointer;
+      }
+
+      form {
+        display: flex;
+        gap: 8px;
+        padding: 12px;
+        border-top: 1px solid #d8dde3;
+        background: #fff;
+      }
+      input {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 12px;
+        font-size: 16px; /* 16px para que el móvil no haga zoom al escribir */
+        border: 1px solid #c3cad3;
+        border-radius: 6px;
+      }
+      #enviar {
+        padding: 10px 16px;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        background: #1f3a5f;
+        color: #fff;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+
+      footer {
+        padding: 6px 12px 10px;
+        font-size: 12px;
+        color: #6b7280;
+        text-align: center;
+        background: #fff;
+      }
+      footer a {
+        color: #1f3a5f;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="chat">
+      <header>
+        <h1>Convenio de Hostelería de Cádiz 2025–2028</h1>
+        <p>Pregunta tus dudas y te respondo citando el artículo</p>
+      </header>
+
+      <div id="mensajes"></div>
+
+      <div id="ejemplos">
+        <button type="button">¿Me tienen que pagar más por la noche?</button>
+        <button type="button">¿Cuántos días me dan si me caso?</button>
+        <button type="button">¿Cuánto cobra un camarero?</button>
+        <button type="button">¿Cuánto preaviso tengo que dar si me voy?</button>
+      </div>
+
+      <form id="formulario">
+        <input
+          id="caja"
+          type="text"
+          placeholder="Escribe tu pregunta…"
+          autocomplete="off"
+          maxlength="300"
+          required
+        />
+        <button id="enviar" type="submit">Enviar</button>
+      </form>
+
+      <footer>
+        Demo con IA. Información orientativa: consulta el convenio oficial o a tu sindicato ·
+        <a href="https://github.com/alejandrocorral509/rag-convenio-hosteleria" target="_blank" rel="noopener">Código y resultados</a>
+      </footer>
+    </div>
+
+    <script>
+      const mensajes = document.getElementById("mensajes");
+      const formulario = document.getElementById("formulario");
+      const caja = document.getElementById("caja");
+      const botonEnviar = document.getElementById("enviar");
+      const ejemplos = document.getElementById("ejemplos");
+
+      // Pasa el **texto** a negrita. Primero escapo el HTML para que nadie pueda meter código.
+      function formatear(texto) {
+        const seguro = texto
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+        return seguro.replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>");
+      }
+
+      // Añade una burbuja al chat y baja hasta el final
+      function añadirBurbuja(texto, tipo) {
+        const burbuja = document.createElement("div");
+        burbuja.className = "burbuja " + tipo;
+        burbuja.innerHTML = formatear(texto);
+        mensajes.appendChild(burbuja);
+        mensajes.scrollTop = mensajes.scrollHeight;
+        return burbuja;
+      }
+
+      async function enviar(texto) {
+        añadirBurbuja(texto, "usuario");
+        ejemplos.remove(); // Tras la primera pregunta ya no hacen falta los ejemplos
+        caja.value = "";
+        botonEnviar.disabled = true;
+
+        const escribiendo = añadirBurbuja("buscando en el convenio…", "asistente escribiendo");
+
+        try {
+          const respuesta = await fetch("/preguntar", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ mensaje: texto }),
+          });
+          if (!respuesta.ok) throw new Error("El servidor ha contestado " + respuesta.status);
+
+          // El lector nos da los trozos según llegan; el decodificador los pasa de bytes a texto
+          const lector = respuesta.body.getReader();
+          const decodificador = new TextDecoder();
+          let textoCompleto = "";
+          let burbuja = null;
+
+          while (true) {
+            const { done, value } = await lector.read();
+            if (done) break;
+
+            if (!burbuja) {
+              // Primer trozo: quito "buscando…" y creo la burbuja de la respuesta
+              escribiendo.remove();
+              burbuja = añadirBurbuja("", "asistente");
+            }
+            textoCompleto += decodificador.decode(value, { stream: true });
+            burbuja.innerHTML = formatear(textoCompleto);
+            mensajes.scrollTop = mensajes.scrollHeight;
+          }
+        } catch (error) {
+          escribiendo.remove();
+          añadirBurbuja("No he podido contestar ahora mismo. Inténtalo de nuevo en un momento.", "asistente");
+          console.error(error);
+        }
+
+        botonEnviar.disabled = false;
+        caja.focus();
+      }
+
+      formulario.addEventListener("submit", (evento) => {
+        evento.preventDefault(); // Que el formulario no recargue la página
+        const texto = caja.value.trim();
+        if (texto) enviar(texto);
+      });
+
+      // Al pulsar una pregunta de ejemplo, se envía tal cual
+      ejemplos.querySelectorAll("button").forEach((boton) => {
+        boton.addEventListener("click", () => {
+          if (!botonEnviar.disabled) enviar(boton.textContent);
+        });
+      });
+
+      añadirBurbuja(
+        "¡Hola! 👋 Respondo dudas sobre el Convenio Colectivo de Hostelería de Cádiz 2025–2028: sueldos, vacaciones, permisos, horarios… Siempre te digo de qué artículo sale la respuesta.",
+        "asistente",
+      );
+    </script>
+  </body>
+</html>

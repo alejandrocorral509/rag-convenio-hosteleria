@@ -1,0 +1,395 @@
+[
+  {
+    "pregunta": "¿Cuánto tiempo de descanso dentro de la jornada tengo?",
+    "respuesta": "15 minutos si la jornada es continuada, y cuentan como tiempo de trabajo. La empresa decide cuándo",
+    "articulos": [
+      "Art. 20"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto exacto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo darte la cifra concreta ni el artículo.\n\nLo que sí sé es la norma general: el **Estatuto de los Trabajadores (art. 34.4)** establece que si tu jornada supera las **6 horas seguidas**, tienes derecho a un descanso de **al menos 15 minutos**. Los convenios de hostelería suelen mejorar ese mínimo, así que conviene comprobar qué dice el convenio en su apartado de jornada y descansos.\n\nPara confirmarlo, puedes:\n- Buscar el convenio en el **Boletín Oficial de la Provincia de Cádiz (BOP)**.\n- Preguntar a tu **sindicato** (CCOO, UGT, etc.) o a la **representación legal de los trabajadores**.\n- Consultar en la **Inspección de Trabajo** o en el **SERCLA**.\n\nSi me pegas el artículo del convenio sobre descansos, te lo explico.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta menciona los 15 minutos de descanso, que es el dato clave, y no lo contradice, aunque no confirma el dato del convenio ni menciona que el descanso computa como tiempo de trabajo ni que la empresa decide cuándo."
+  },
+  {
+    "pregunta": "¿Quién elige las vacaciones?",
+    "respuesta": "La empresa, de común acuerdo con el comité o los delegados de personal. Se pueden dividir en 2 periodos como máximo y hay que avisar con al menos 2 meses de antelación",
+    "articulos": [
+      "Art. 24"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto exacto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo citarte el artículo ni confirmar cómo lo regula. Lo que sí sé es la regla general del Estatuto de los Trabajadores (art. 38):\n\n- El periodo de vacaciones se fija **de común acuerdo entre empresa y trabajador**, salvo que el convenio establezca otra cosa.\n- Si no hay acuerdo, lo fija el **empresario**, previa consulta con los representantes de los trabajadores.\n- Las fechas deben conocerse **con al menos dos meses de antelación**.\n\nEl convenio provincial puede tener reglas propias, por ejemplo sobre turnos, antigüedad o rotación en temporada alta. Para saberlo con seguridad, revisa el artículo de vacaciones del convenio o pregunta a tu representante sindical o a la asesoría laboral.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da el dato clave (la empresa decide de acuerdo con el comité o los delegados) y, en cambio, dice que las vacaciones se fijan de común acuerdo entre empresa y trabajador, lo que contradice la respuesta correcta. Tampoco menciona el límite de dos periodos."
+  },
+  {
+    "pregunta": "¿Cuántos días de vacaciones me corresponden?",
+    "respuesta": "30 días, y no se pueden cambiar por dinero",
+    "articulos": [
+      "Art. 24"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028, así que no puedo confirmarte cuántos días te corresponden ni en qué artículo está regulado.\n\nLo que sí puedo decirte es que el Estatuto de los Trabajadores (art. 38) fija un mínimo de 30 días naturales al año (o la parte proporcional), y que el convenio puede mejorarlo, pero no reducirlo. Para tu caso concreto, mira el artículo del convenio sobre vacaciones, que suele estar en el capítulo de jornada y descansos. Lo tienes publicado en el Boletín Oficial de la Provincia de Cádiz (BOP). También puedes preguntar a tu sindicato (CCOO, UGT, etc.) o a Inspección de Trabajo.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no afirma que el convenio fije 30 días: solo menciona los 30 días del Estatuto como mínimo legal y reconoce que no tiene el texto. Además, omite que las vacaciones no se pueden sustituir por dinero."
+  },
+  {
+    "pregunta": "¿Cuántas horas máximo puedo echar al día?",
+    "respuesta": "40 horas a la semana. El convenio solo fija un tope de 9 horas diarias cuando la empresa reparte la jornada de forma irregular",
+    "articulos": [
+      "Art. 20"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto exacto del artículo de jornada de este convenio, así que no puedo darte la cifra concreta con seguridad. Lo que sí sé es el marco general:\n\n- **Estatuto de los Trabajadores, art. 34.3:** hay que respetar al menos **12 horas de descanso entre el final de una jornada y el inicio de la siguiente**.\n- **Art. 34.3 (límite diario):** la jornada ordinaria no puede superar **9 horas diarias**, salvo que el convenio establezca otra distribución.\n- **Jornada anual:** el convenio fija el máximo de horas al año, y la distribución diaria puede variar según la temporada o los turnos.\n\nPara saber el máximo exacto en tu caso, busca el artículo de **jornada de trabajo** en el convenio (suele estar en el capítulo de tiempo de trabajo), publicado en el **BOP de Cádiz**. También puedes consultar a tu delegado sindical o a la asesoría laboral. Si me pegas el texto del artículo, te lo explico.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no da el dato clave del convenio (40 horas semanales) y no identifica el tope de 9 horas diarias como una regla que solo aplica con jornada irregular, sino como norma general del Estatuto."
+  },
+  {
+    "pregunta": "¿Me deben pagar más por trabajar festivos?",
+    "respuesta": "Sí: o se pagan con un recargo del 150 %, o se suman a las vacaciones, o se disfrutan en bloque. Elige el trabajador avisando por escrito antes del 31 de diciembre",
+    "articulos": [
+      "Art. 23"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No puedo confirmarte si el Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028 te da un plus por trabajar festivos, ni cuánto sería. No tengo el texto del convenio y no quiero darte una cifra o un artículo inventados.\n\nLo que sí puedo decirte en general es que el Estatuto de los Trabajadores deja que el convenio o el contrato regulen la compensación por trabajar en festivo, así que muchos convenios de hostelería incluyen un plus o un día libre compensatorio. Aun así, cómo se aplica en tu caso depende del texto exacto.\n\nPara saberlo con seguridad:\n\n1. **Busca el convenio en el BOP de Cádiz** (Boletín Oficial de la Provincia) o en la web de la Junta de Andalucía. Busca el artículo sobre jornada, festivos o \"plus de festivos\" y las tablas salariales.\n2. **Revisa tu nómina y tu contrato** por si ya aparece un plus de festivo.\n3. **Pregunta a tu sindicato (UGT, CCOO) o a la asesoría laboral.** Pueden decirte la cantidad exacta y si te la deben.\n4. **Si te la niegan**, la Inspección de Trabajo puede revisarlo.\n\nSi me pegas el artículo del convenio sobre festivos, te lo explico con tus palabras.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no contiene el dato clave (el recargo del 150 %, o la alternativa de sumarlo a vacaciones o disfrutarlo en bloque) y se limita a decir que no puede confirmarlo, sin afirmar que sí se pague más por festivos."
+  },
+  {
+    "pregunta": "¿Me deben pagar las horas extras?",
+    "respuesta": "Sí, con un 75 % más sobre el valor de la hora ordinaria. Además, no se permiten horas extra habituales",
+    "articulos": [
+      "Art. 21"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No puedo confirmarte con certeza qué dice el convenio de Cádiz sobre las horas extras, porque no tengo el texto exacto y no quiero inventarte un artículo.\n\nLo que sí es norma general del Estatuto de los Trabajadores (art. 35):\n\n- **Las horas extras se pagan o se compensan con descanso.** El convenio o tu contrato suele decir cuál de las dos cosas aplica y cuánto se paga cada hora.\n- **Hay un máximo de 80 horas extra al año**, salvo que el convenio fije otro límite.\n- **En contratos a tiempo parcial no se hacen horas extra**, salvo casos de fuerza mayor.\n\nPara resolver tu duda:\n\n1. **Mira tu nómina.** Si aparecen horas extra y su importe, ya están pagadas.\n2. **Revisa tu registro de jornada.** La empresa debe llevar un control diario de tu horario (art. 34.9 ET), así que puedes pedir ver tus fichajes.\n3. **Consulta el convenio** en el BOP de Cádiz o pide el texto a tu sindicato (CCOO, UGT, etc.), que te dirá la tarifa exacta y el artículo correspondiente.\n\nSi me cuentas tu situación (cuántas horas has hecho, si te las pagan o te las compensan, y si tienes contrato a tiempo completo o parcial), te oriento mejor sobre qué reclamar.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no contiene el dato clave (el recargo del 75 % sobre la hora ordinaria) ni menciona que no se permiten horas extra habituales. Solo da normas generales y admite que no sabe qué dice el convenio."
+  },
+  {
+    "pregunta": "¿Cuántas horas deben pasar entre jornada y jornada?",
+    "respuesta": "12 horas, salvo en el cambio de turno de noche a mañana, que se compensa",
+    "articulos": [
+      "Art. 20"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto exacto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo citarte el artículo concreto ni confirmar si tiene una regla propia.\n\nLo que sí sé es la norma general: el artículo 34.3 del Estatuto de los Trabajadores fija un descanso mínimo de **12 horas** entre el final de una jornada y el inicio de la siguiente. El convenio puede mejorar ese mínimo, pero no puede bajarlo.\n\nPara confirmarlo en tu caso, busca en el convenio el capítulo de jornada y descansos, o pregunta a tu sindicato, a la asesoría laboral o a la Inspección de Trabajo.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta da el dato de 12 horas, pero omite la excepción del cambio de turno de noche a mañana y afirma que el convenio no puede bajar ese mínimo, lo que no concuerda con la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Me deberían pagar más por la noche?",
+    "respuesta": "Sí, al menos un 25 % más sobre el salario base por las horas entre las 22:00 y las 6:00 (nocturnidad)",
+    "articulos": [
+      "Art. 7"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "No lo sé con seguridad. No tengo el texto exacto del Convenio de Hostelería de Cádiz 2025-2028, así que no puedo citarte el artículo ni la cuantía del plus.\n\nEn general, el Estatuto de los Trabajadores (art. 36) regula el trabajo nocturno, que suele ser el que se realiza entre las 22:00 y las 6:00, y deja en manos del convenio cómo se compensa. Muchos convenios de hostelería fijan un **plus de nocturnidad**, normalmente como porcentaje del salario. Pero eso depende de lo que diga tu convenio concreto.\n\nPara saberlo:\n\n1. **Busca en el convenio** (publicado en el BOP de Cádiz) los artículos sobre *complementos salariales* o *jornada/trabajo nocturno*.\n2. **Mira tu nómina**: si aparece un concepto de nocturnidad o plus nocturno, ya lo cobras.\n3. **Si trabajas de noche y no lo cobras**, consulta con tu sindicato (CCOO o UGT), una gestoría o la Inspección de Trabajo.\n\nSi me pegas el artículo del convenio o me dices tu horario y tu categoría, te ayudo a interpretarlo.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no incluye el dato clave (un 25 % mínimo sobre el salario base por las horas entre las 22:00 y las 6:00). Solo dice que el plus \"suele\" existir y que depende del convenio, sin concretar la cuantía ni el tramo horario."
+  },
+  {
+    "pregunta": "¿Tengo baja por paternidad o maternidad?",
+    "respuesta": "Sí: 16 semanas para cada progenitor, de las que las 6 primeras tras el parto son obligatorias (26 semanas en familias monoparentales)",
+    "articulos": [
+      "Art. 27"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "No tengo acceso al texto concreto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo decirte con certeza qué establece sobre permisos o bajas por paternidad o maternidad, ni citarte un artículo.\n\nLo que sí puedo explicarte, de forma general, es que el permiso por nacimiento, adopción o acogimiento está regulado por el Estatuto de los Trabajadores y la Ley de la Seguridad Social, no solo por el convenio. Desde 2021, en España el permiso de nacimiento es igual para ambos progenitores (con condiciones de duración que han ido cambiando), y la prestación económica la paga la Seguridad Social mientras dura la baja, siempre que cumplas los requisitos de cotización.\n\nPara saber si te corresponde, en tu caso concreto y qué mejora puede tener el convenio de Cádiz:\n- Consulta el texto del convenio en el BOP de Cádiz o pide una copia a tu empresa o a tu sindicato (CCOO, UGT, etc.).\n- Pregunta en el INSS o en la Seguridad Social, o acude a la asesoría laboral de tu sindicato.\n\nSi me dices tu situación (si eres madre o padre, si es un nacimiento, adopción o acogimiento, y cuánto tiempo llevas cotizando), puedo explicarte de forma general cómo funciona el permiso.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da el dato clave (16 semanas por progenitor, 6 obligatorias tras el parto, 26 en monoparentales) y no afirma que el convenio no lo regule; solo menciona de forma vaga que el permiso es igual para ambos progenitores, sin cifras."
+  },
+  {
+    "pregunta": "¿El uniforme me lo debe proporcionar la empresa?",
+    "respuesta": "Sí: 2 equipos al año (verano e invierno) y al menos 2 pares de zapatos. Si no lo da, debe pagar 25,45 € al mes en 2026 (el artículo dice 24,35 €, que es la cifra de 2025)",
+    "articulos": [
+      "Art. 10",
+      "Anexo III"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "No tengo el texto del Convenio de Hostelería de Cádiz 2025-2028 a mano, así que no puedo confirmarte qué dice exactamente ni citarte el artículo. Si te respondiera de memoria, podría equivocarme.\n\nLo que sí puedo decirte en general es que los convenios de hostelería suelen regular el uniforme: quién lo da, cuántas prendas, cada cuánto se renuevan y quién paga su lavado. Si el convenio lo dice, eso manda sobre lo que ponga tu contrato.\n\nPara saberlo con certeza:\n\n- **Busca en el convenio** el artículo sobre \"uniformes\", \"vestuario\" o \"ropa de trabajo\". Lo tienes en el BOP de Cádiz.\n- **Revisa tu contrato** y las normas internas de la empresa.\n- **Pregunta a tu delegado sindical** o a la sección sindical de tu centro.\n- **Consulta a la Inspección de Trabajo** o a un sindicato si la empresa no te lo da o te quiere cobrar.\n\nSi me pegas el artículo del convenio o me dices qué pone tu contrato, te digo qué significa.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no contiene el dato clave (2 equipos al año y al menos 2 pares de zapatos, o el pago de 25,45 €/mes si no se da). Tampoco reconoce que no encuentra el dato: afirma que los convenios \"suelen\" regularlo y da pautas generales, sin confirmar lo que dice el convenio concreto."
+  },
+  {
+    "pregunta": "Si tengo que comer en mi jornada, ¿me tengo que llevar yo la comida?",
+    "respuesta": "No, si el local sirve comidas: hay derecho a manutención, o a cobrar 39,04 € al mes en su lugar en 2026 (el artículo dice 37,36 €, la cifra de 2025). En cafeterías decide la empresa",
+    "articulos": [
+      "Art. 11",
+      "Anexo III"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "No lo sé con certeza. No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028 y no quiero inventarte un artículo.\n\nEn general, en los convenios de hostelería suele regularse si la empresa debe dar la comida durante la jornada (o una compensación económica si no la da). Para saber qué aplica a tu caso, mira el apartado del convenio sobre **comidas, manutención o dietas**, y revisa también tu contrato. Si no lo encuentras, pregunta a tu sindicato (CCOO, UGT) o a la Inspección de Trabajo, que pueden confirmártelo con el texto exacto.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no da el dato clave (que si el local sirve comidas la empresa debe darlas o pagar una compensación, y que no hay que llevarla uno mismo). Solo menciona de forma general que \"suele regularse\" y remite a otras fuentes, sin afirmar nada concreto sobre el caso."
+  },
+  {
+    "pregunta": "¿Cuántos días de permiso me dan si me caso?",
+    "respuesta": "18 días naturales",
+    "articulos": [
+      "Art. 25"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "No tengo el texto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo confirmarte cuántos días te corresponden según el convenio.\n\nLo que sí sé es que la ley general (artículo 37.3.b del Estatuto de los Trabajadores) da **15 días naturales** de permiso retribuido por matrimonio. Los convenios pueden mejorar esa cifra, así que el convenio de Cádiz podría darte más.\n\nPara confirmarlo, puedes:\n- Buscar en el convenio el artículo de **permisos retribuidos** (suele estar en la sección de jornada, vacaciones o permisos).\n- Preguntar a tu departamento de RRHH o a tu empresa.\n- Consultar con tu sindicato o con el sindicato de hostelería de Cádiz.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no da el dato clave (18 días naturales) y solo ofrece los 15 días de la ley, sin confirmar la cifra del convenio."
+  },
+  {
+    "pregunta": "¿Qué salario bruto le corresponde a un camarero?",
+    "respuesta": "El camarero está en el Grupo 4. Salario base mensual en 2026: 1.411,04 € (establecimiento A), 1.277,17 € (B) o 1.253,89 € (C)",
+    "articulos": [
+      "Anexo II",
+      "Anexo III"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "No tengo las tablas salariales exactas del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo darte una cifra bruta fiable. Si te la diera, podría estar inventada.\n\nPara saberlo con seguridad:\n\n- **Tablas salariales:** suelen estar en un anexo del convenio, con el salario por categoría profesional (camarero/a, según el texto) y, a veces, por año de vigencia.\n- **Texto oficial:** el convenio se publica en el Boletín Oficial de la Provincia de Cádiz (BOP). Ahí puedes localizar el artículo sobre salarios y el anexo de tablas.\n- **Tu nómina:** compara el salario base de tu recibo con la tabla de tu categoría. Si no coincide, pregunta a tu empresa o a tu sindicato.\n- **Asesoramiento:** CCOO, UGT o la asesoría laboral de tu centro de trabajo pueden confirmarte la cifra y los complementos que te correspondan (antigüedad, pagas extra, plus de nocturnidad, etc.).\n\nSi me pegas el texto del artículo o de la tabla salarial, te ayudo a leerla e interpretarla.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da ninguna cifra salarial ni menciona el Grupo 4 ni los importes de la respuesta correcta; se limita a decir que no tiene las tablas, lo que no coincide con el dato clave requerido."
+  },
+  {
+    "pregunta": "¿Cuánto cobra a la hora un camarero en Cádiz?",
+    "respuesta": "No viene directamente: se calcula como salario base x 12 / 1.800 horas. En 2026, unos 9,41 € (A), 8,51 € (B) u 8,36 € (C) brutos",
+    "articulos": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 7",
+      "Art. 20"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "No tengo las tablas salariales exactas de este convenio, así que no puedo darte una cifra fiable para un camarero. Si te invento un importe, podrías acabar con una idea equivocada.\n\nPara saberlo con certeza:\n\n- **Tablas salariales:** suelen venir en un anexo del propio convenio, con el salario por categoría (en este caso, camarero/a) y por año de vigencia (2025, 2026, 2027 y 2028).\n- **Pago por hora:** normalmente se calcula dividiendo el salario anual entre las horas de trabajo anuales que fija el convenio. Confirma en el artículo de jornada cuál es esa cifra.\n- **Texto oficial:** el convenio se publica en el Boletín Oficial de la Provincia de Cádiz (BOP). Ahí está el texto completo y las tablas.\n- **Tu nómina:** si quieres comprobar si te pagan bien, compara tu salario bruto con la tabla de tu categoría y tu año.\n\nSi me pegas el texto del anexo salarial o del artículo de jornada, te ayudo a calcular la cifra por hora paso a paso.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no reconoce el dato clave: la respuesta correcta da la fórmula (salario base x 12 / 1.800 horas) y cifras de 9,41 €, 8,51 € y 8,36 € brutos. Además, no dice que el convenio no lo regula, sino que no tiene las tablas. Aunque la respuesta sea cauta y no se invente cifras, no contiene el dato de la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuánto debería cobrar neto por hora?",
+    "respuesta": "El convenio no lo regula: solo da importes brutos. El neto depende del IRPF y de la Seguridad Social de cada persona",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No tengo las tablas salariales de este convenio, así que no puedo darte una cifra exacta. Si te la inventara, podrías acabar con una idea falsa de lo que te corresponde.\n\n**Dónde mirarlo:**\n- **Tablas salariales**: suelen estar en un anexo del convenio, con el salario por categoría profesional. No sé el número de artículo exacto, así que búscalo en el anexo o en el apartado de salarios.\n- **Publicación oficial**: el convenio se publica en el BOP de Cádiz. Ahí tienes el texto completo.\n- **Tu categoría**: tu sueldo depende de la categoría que figure en tu contrato y en tu nómina.\n\n**Cómo pasar de bruto a neto por hora (orientativo):**\n1. Coge el salario bruto anual de tu categoría según las tablas (con pagas extras).\n2. Divídelo entre las horas anuales de tu jornada. El convenio indica cuántas son.\n3. Para el neto, resta aproximadamente un 6,5% de cotizaciones a la Seguridad Social y la retención de IRPF, que depende de tu situación personal (estado civil, hijos, otros ingresos).\n\nSi me dices tu categoría, tu jornada anual y si las pagas van prorrateadas, puedo ayudarte a hacer el cálculo paso a paso, siempre que tengas a mano la cifra de la tabla.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente no inventa ninguna cifra del convenio, dice que no puede dar un importe exacto y explica que el neto depende de la retención de IRPF y de las cotizaciones de cada persona, que es el dato clave de la respuesta correcta. Aunque no dice expresamente que el convenio no regula el neto, no contradice esa idea."
+  },
+  {
+    "pregunta": "¿Cuántos días de asuntos propios tengo?",
+    "respuesta": "El convenio no lo regula",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No tengo los datos concretos del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028 sobre los días de asuntos propios, así que no quiero darte un número que podría ser incorrecto.\n\nPara saberlo, puedes:\n\n- **Buscar el artículo de permisos o licencias** del convenio. Suele estar en el capítulo de permisos retribuidos o de jornada y vacaciones.\n- **Consultar el texto oficial** en el Boletín Oficial de la Provincia de Cádiz (BOP), donde se publican los convenios.\n- **Preguntar a tu empresa o a tu sindicato** (CCOO, UGT u otro que tengas), que te lo pueden confirmar rápidamente.\n\nSi me pegas el texto del artículo, te lo explico con palabras sencillas.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl convenio correcto indica que no regula los días de asuntos propios, y el asistente reconoce que no tiene ese dato y no inventa un número."
+  },
+  {
+    "pregunta": "¿Cuál es el máximo de días que puedo estar sin vacaciones?",
+    "respuesta": "El convenio no fija un máximo de días seguidos, pero las vacaciones van por año natural: hay que disfrutarlas antes del 31 de diciembre",
+    "articulos": [
+      "Art. 24"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "No tengo el texto exacto del artículo de vacaciones del convenio provincial de Hostelería de Cádiz 2025-2028, así que no puedo decirte con seguridad el plazo que aplica en tu caso.\n\nLo que sí sé es la norma general del Estatuto de los Trabajadores (art. 38): tienes derecho a al menos **30 días naturales de vacaciones retribuidas al año**. Ese derecho no se pierde por acumularlo, pero las vacaciones deben disfrutarse dentro del año natural o del plazo que fije el convenio o la empresa, y **no se pueden sustituir por dinero** (salvo al terminar el contrato, para las vacaciones no disfrutadas).\n\nPara saber el plazo exacto y las reglas concretas (cuántos días, fechas de disfrute, si hay límite para acumularlas), mira el artículo de vacaciones del convenio. Si tienes dudas, pregunta a tu sindicato (CCOO, UGT) o a la asesoría laboral de tu empresa.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta menciona el dato clave, que las vacaciones deben disfrutarse dentro del año natural, y no contradice la respuesta correcta, aunque lo presenta con cautelas y sin afirmar que el convenio no fija un máximo de días."
+  },
+  {
+    "pregunta": "¿Cuántos días libres me dan al año?",
+    "respuesta": "Depende: 30 días de vacaciones (Art. 24), 3 días de descanso cada 2 semanas, o 2 días por semana si el centro tiene más de 20 trabajadores (Art. 22), y los festivos trabajados se compensan (Art. 23)",
+    "articulos": [
+      "Art. 24",
+      "Art. 22",
+      "Art. 23"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028 y no puedo confirmarte el número exacto de días libres ni citar su artículo, así que no quiero darte una cifra que pueda estar mal.\n\nLo que sí puedo decirte, como referencia general de la normativa española:\n\n- **Vacaciones:** el Estatuto de los Trabajadores fija un mínimo de 30 días naturales (o el equivalente en laborables), salvo que el convenio mejore esa cifra.\n- **Descanso semanal:** el mínimo legal es de día y medio ininterrumpido a la semana. Muchos convenios de hostelería lo amplían, así que conviene comprobarlo en el convenio de Cádiz.\n\nPara saber lo que te corresponde a ti, mira en el convenio los artículos sobre **vacaciones** y **descansos semanales y festivos**. Lo tienes publicado en el BOP de Cádiz. También puedes preguntar a tu delegado sindical o a la asesoría laboral de tu empresa, que te dirán la cifra aplicable a tu categoría y a tu contrato.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no da el dato clave (30 días de vacaciones, los días de descanso según el número de trabajadores del centro ni la compensación de festivos), y tampoco dice que el convenio no lo regule; solo reconoce no tener el texto."
+  },
+  {
+    "pregunta": "¿Existe un plus por transporte?",
+    "respuesta": "Sí, por cada día trabajado: 3,02 € en 2026 (3,96 € en hoteles fuera del casco urbano). El artículo dice 2,89 €, que es la cifra de 2025",
+    "articulos": [
+      "Art. 9",
+      "Anexo III"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "No lo sé con seguridad. No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028 y no quiero inventarte un artículo ni una cantidad.\n\nPara comprobarlo:\n\n- **Busca en el texto del convenio** los artículos sobre retribuciones o complementos salariales, y mira si aparece \"plus de transporte\", \"plus de distancia\" o \"compensación por desplazamiento\".\n- **Consulta el BOP de Cádiz** (Boletín Oficial de la Provincia), donde se publica el convenio.\n- **Pregunta a tu sindicato** (CCOO, UGT u otro) o a la asesoría laboral de tu empresa.\n\nSi me pegas el texto del artículo o la tabla salarial, te lo explico con tus palabras.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da el dato clave (3,02 € por día en 2026, o 3,96 € en hoteles fuera del casco urbano) y no afirma que exista el plus; solo declara no saber la respuesta y sugiere cómo comprobarlo, sin reconocer que el convenio sí lo regula."
+  },
+  {
+    "pregunta": "¿Cuántas pagas extras tengo?",
+    "respuesta": "Tres: julio y diciembre (una mensualidad cada una, antes del día 15) y octubre (30 días de salario base más antigüedad)",
+    "articulos": [
+      "Art. 8"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto exacto del artículo sobre pagas extraordinarias del Convenio de Hostelería de Cádiz 2025-2028, así que no puedo confirmarte el número sin riesgo de equivocarme.\n\nEn muchos convenios de hostelería las pagas extra son dos o tres (por ejemplo, verano, Navidad y, en algunos casos, una de beneficios), pero eso depende de lo que diga el convenio de Cádiz, y no quiero darte un dato inventado.\n\nPara saberlo con seguridad:\n- **Busca el artículo del convenio sobre \"pagas extraordinarias\"** en el texto publicado en el BOP de Cádiz.\n- **Revisa tu nómina**: suele aparecer el concepto de cada paga.\n- **Pregunta a tu representante sindical o a tu empresa** si tienes dudas sobre cuántas te corresponden y cuándo se cobran.\n\nSi me pegas el artículo, te explico en palabras sencillas qué pagas tienes y cuándo se cobran.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da el dato clave (tres pagas: julio, diciembre y octubre) y no reconoce que la respuesta correcta sea conocida; solo sugiere que \"dos o tres\" es posible, sin acertar ni contradecir explícitamente, por lo que no cumple el requisito de contener el dato clave."
+  },
+  {
+    "pregunta": "¿Cuánto tiempo es el periodo de prueba?",
+    "respuesta": "El convenio no lo fija: remite al Acuerdo Laboral Estatal de Hostelería (ALEH)",
+    "articulos": [
+      "Art. 36"
+    ],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No tengo el texto exacto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo darte con seguridad la duración que fija ni el artículo donde aparece.\n\nLo que sí puedo decirte es la regla general del Estatuto de los Trabajadores (art. 14): el periodo de prueba máximo es de 6 meses para técnicos titulados y de 2 meses para el resto de trabajadores. En empresas de menos de 25 trabajadores, para los que no son técnicos titulados, el máximo es de 3 meses. El convenio puede fijar un plazo más corto, pero no uno más largo que el de la ley.\n\nPara confirmarlo, busca en el convenio el artículo sobre \"periodo de prueba\" (suele estar en la parte de contratación o ingreso) en el BOP de Cádiz o en la web de la Delegación de Trabajo. Si me pegas el texto del artículo, te lo explico.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no reconoce que el convenio no fija el periodo de prueba ni menciona el ALEH como remisión; en cambio, da datos del Estatuto de los Trabajadores como si fueran la regulación aplicable, sin acertar con el dato clave."
+  },
+  {
+    "pregunta": "¿Cuánto tiempo tiene que haber de preaviso si me voy de la empresa?",
+    "respuesta": "4 días para un camarero (15 días para jefes y encargados). Si no avisas, te pueden descontar un día de salario por cada día de retraso",
+    "articulos": [
+      "Art. 46"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto del convenio a mano, así que **no puedo confirmarte el plazo exacto ni el artículo concreto** del Convenio Colectivo de Hostelería de Cádiz 2025-2028. No quiero inventarte un número.\n\nLo que te recomiendo:\n\n- **Busca en el convenio** el artículo sobre **dimisión o preaviso** (suele estar en la parte de extinción del contrato). Ahí aparecerá el plazo según tu categoría y si tu contrato es fijo o temporal.\n- **Mira tu contrato y tu nómina**, por si indican algún plazo.\n- **Consulta con tu sindicato, con la asesoría laboral o con la Inspección de Trabajo** si tienes dudas. Ellos pueden decirte el plazo exacto y qué pasa si no lo cumples.\n\nSi me pegas el artículo del convenio sobre preaviso, te lo explico con gusto.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta correcta da el plazo de preaviso (4 días para camarero, 15 para jefes y encargados) y la consecuencia de no avisar. El asistente no da ningún dato y se limita a remitir al convenio, así que no contiene el dato clave, aunque no contradiga nada."
+  },
+  {
+    "pregunta": "Si muere un familiar, ¿tengo permiso para faltar?",
+    "respuesta": "Sí: 3 días laborables (4 si es fuera de la provincia) por cónyuge, padres, hijos, nietos, hermanos o suegros y cuñados",
+    "articulos": [
+      "Art. 25"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "No tengo el texto exacto del Convenio de Hostelería de Cádiz 2025-2028, así que no puedo citarte el artículo concreto ni confirmar si mejora las condiciones de la ley.\n\nLo que sí sé es que el Estatuto de los Trabajadores, en su **artículo 37.3.b**, reconoce permiso retribuido por fallecimiento de un familiar de **primer o segundo grado de consanguinidad o afinidad** (padres, hijos, abuelos, hermanos, suegros, nietos, cuñados...). Por defecto son **2 días**, o **4 si hay que desplazarse fuera de la provincia**. Muchos convenios amplían estos días o los regulan de otra forma, por eso conviene comprobarlo.\n\nPara confirmarlo en tu caso:\n1. Busca en el convenio el capítulo de **licencias o permisos retribuidos**. Ahí suele aparecer este supuesto.\n2. Si lo tienes a mano, mira también tu contrato y el reglamento interno de la empresa.\n3. Si hay dudas, pregunta a tu sindicato, a la asesoría laboral o a la inspección de trabajo.\n\nAvisa a tu empresa cuanto antes y guarda el justificante de la defunción por si te lo piden.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente indica 2 días por defecto según el Estatuto y no menciona los 3 días laborables del convenio, por lo que contradice el dato clave aunque acierte los 4 días fuera de la provincia."
+  },
+  {
+    "pregunta": "Si tengo un examen del carnet de coche, ¿puedo faltar?",
+    "respuesta": "No está previsto: el permiso por exámenes (hasta 3 días) es solo para la ESO o estudios superiores en centros oficiales",
+    "articulos": [
+      "Art. 25"
+    ],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No tengo el texto exacto del Convenio de Hostelería de Cádiz 2025-2028, así que no puedo confirmarte si hay un permiso específico para el examen del carnet de conducir.\n\nEn general, el permiso retribuido está regulado en el artículo 37.3 del Estatuto de los Trabajadores y en los permisos del propio convenio, y el examen de conducir no aparece ahí de forma expresa. Por eso, lo más seguro es:\n\n1. **Revisar el artículo del convenio sobre permisos y licencias**, por si contempla exámenes oficiales.\n2. **Preguntar a tu empresa** si te puede dar el día, con vacaciones, días propios o un cambio de turno.\n3. **Consultar con tu sindicato o con la asesoría laboral**, que te dirá con certeza qué te corresponde.\n\nNo faltes sin avisar ni sin acuerdo, porque una falta injustificada puede acarrear sanción.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente reconoce que no tiene el texto del convenio y no encuentra un permiso para el examen de conducir, sin inventar ningún dato, lo que cumple la regla para cuando el convenio no lo regula."
+  },
+  {
+    "pregunta": "¿Cuántos días puedo estar de baja por enfermedad?",
+    "respuesta": "El convenio no fija cuánto dura la baja (eso es de la Seguridad Social). Sí dice que la empresa complementa con un 25 % de la base de cotización desde el 4.º día (desde el 1.º si es accidente laboral) y hasta 18 meses",
+    "articulos": [
+      "Art. 28"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "No tengo el texto exacto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028, así que no puedo darte un número de días con garantía ni citarte el artículo.\n\nLo que sí puedo explicarte en general: la baja por enfermedad común en España no tiene un límite de días fijo en la ley como tal. Lo que suele regir es:\n\n- **Incapacidad temporal (IT):** la baja la da el médico de la Seguridad Social, y el subsidio lo paga la Seguridad Social (y en los primeros días, a veces la empresa, según lo que diga el convenio o la ley).\n- **Duración máxima:** en general, 365 días, prorrogables hasta 180 más si se sigue en proceso de recuperación o de evaluación de incapacidad permanente.\n\nPero el convenio puede mejorar algunas condiciones (por ejemplo, complementos de la empresa durante la baja o cómo se pagan los primeros días), y eso es lo que tendrías que mirar en el texto del convenio o preguntarle a tu sindicato, a la representación de los trabajadores o a un graduado social.\n\nSi me pasas el artículo sobre incapacidad temporal o bajas, te digo qué dice exactamente.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no menciona el dato clave: el complemento empresarial del 25 % desde el 4.º día (desde el 1.º en accidente laboral) hasta 18 meses. Solo reconoce que no tiene el texto del convenio."
+  },
+  {
+    "pregunta": "¿Cuánto me tienen que pagar?",
+    "respuesta": "Depende del grupo profesional y del tipo de establecimiento. El mínimo del convenio en 2026 es 1.253,89 € al mes; un camarero (Grupo 4) cobra entre 1.253,89 € y 1.411,04 €",
+    "articulos": [
+      "Anexo II",
+      "Anexo III"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "No tengo las tablas salariales del Convenio de Hostelería de Cádiz 2025-2028 con las cifras exactas, así que no te voy a dar un importe que pueda estar mal.\n\nEl salario depende sobre todo de tu **categoría profesional** (camarero, cocinero, ayudante, etc.) y, en su caso, de tu **nivel salarial**. Las cantidades están en las **tablas salariales** que vienen como anexo del convenio. Puedes encontrarlo en el **BOP de Cádiz** o pedirlo a tu sindicato (CCOO, UGT) o a la patronal.\n\nComo referencia mínima, ningún convenio puede pagar menos que el **SMI**, que en 2025 es de 1.184 € al mes en 14 pagas. Verifica esa cifra, porque puede haber cambiado.\n\nSi me dices tu categoría y si trabajas a jornada completa o parcial, te explico cómo leer la tabla. Para confirmar tu cantidad exacta, compárala con tu nómina o consulta con tu sindicato o la Inspección de Trabajo.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no incluye el dato clave: no da el mínimo del convenio (1.253,89 € al mes) ni la horquilla salarial del camarero (Grupo 4), y solo menciona el SMI de 2025, que no es la cifra pedida."
+  },
+  {
+    "pregunta": "¿Las propinas las deben coger todos?",
+    "respuesta": "El convenio no regula las propinas. Como mucho, el Art. 5 respeta los acuerdos de cada empresa sobre 'porcentajes de servicio'",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No lo sé con seguridad. No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028 y no quiero darte un artículo que no puedo comprobar.\n\nComo orientación general, en muchos convenios y empresas la propina se reparte entre la plantilla según lo que se acuerde, pero eso depende de lo que diga tu convenio o tu empresa, así que no puedo confirmarte si \"tiene que\" cogerla todo el mundo.\n\nPara saberlo con certeza, puedes:\n- Mirar el capítulo de retribuciones o salarios del convenio, que deberías encontrar en el BOP de Cádiz.\n- Preguntar a tu sindicato (CCOO, UGT u otro) o a tu representante de personal.\n\nSi me pegas el artículo, te lo explico.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente no inventa ningún artículo y reconoce que no puede confirmar la respuesta sin el texto del convenio, que es lo que exige la regla cuando la respuesta correcta dice que el convenio no lo regula."
+  },
+  {
+    "pregunta": "Si alguien está a jornada parcial, ¿le corresponden propinas?",
+    "respuesta": "El convenio no regula las propinas. Como mucho, el Art. 5 respeta los acuerdos de cada empresa sobre 'porcentajes de servicio'",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028 a mano, así que no puedo confirmar qué dice sobre propinas ni citar el artículo exacto. No quiero inventarlo.\n\nLo que sí puedo decirte en general:\n\n- **Propinas voluntarias:** normalmente no son salario, sino dinero que dan los clientes. Su reparto depende de lo que diga el convenio, un acuerdo de empresa o la práctica del local.\n- **Jornada parcial:** la normativa laboral exige trato no discriminatorio a los trabajadores a tiempo parcial (principio de igualdad recogido en el Estatuto de los Trabajadores). Por eso, en muchos casos el reparto de propinas se hace según horas trabajadas, pero eso depende de cómo esté redactado el convenio o el reparto interno.\n\nPara saber con seguridad qué corresponde en tu caso:\n\n1. Busca en el convenio el artículo sobre propinas o retribuciones complementarias (el índice o el buscador del BOP de Cádiz te ayudará).\n2. Revisa si hay un acuerdo de empresa o un reparto por escrito en tu local.\n3. Si hay dudas, consulta con tu sindicato (CCOO, UGT, etc.) o con la Inspección de Trabajo.\n\nSi me pasas el texto del artículo, te digo qué dice con exactitud.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no reconoce que el convenio no regula las propinas ni menciona el Art. 5 y los acuerdos sobre porcentajes de servicio. Además, afirma sin base que el reparto suele hacerse por horas trabajadas, un dato que no está en la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cobro más por antigüedad?",
+    "respuesta": "Sí: un % sobre una base de 653,98 € en 2026 (el artículo dice 625,82 €, la de 2025). Con 5 años, un 4 % (unos 26,16 € al mes)",
+    "articulos": [
+      "Art. 6",
+      "Anexo III"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "No lo sé con seguridad. No tengo el texto del Convenio Colectivo de Hostelería de Cádiz 2025-2028, así que no puedo decirte si hay complemento por antigüedad, cómo se calcula (trienios, quinquenios u otro sistema) ni qué cantidad corresponde, y no quiero inventarte un artículo ni una cifra.\n\nPara saberlo con certeza:\n\n- **Mira el convenio.** Busca el artículo sobre \"antigüedad\" o \"complementos salariales\" en el texto publicado en el BOP de Cádiz.\n- **Revisa tu nómina.** Si cobras antigüedad, suele aparecer como concepto aparte.\n- **Pregunta a tu sindicato** (CCOO, UGT u otro) o a la asesoría laboral de tu empresa.\n\nSi me pegas el artículo del convenio, te explico qué dice.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da el dato clave (sí hay complemento por antigüedad, con un 4 % a los 5 años sobre una base de 653,98 €) y dice no saberlo. La excepción para \"no lo regula\" no aplica, porque la respuesta correcta sí afirma que el convenio lo regula."
+  },
+  {
+    "pregunta": "¿Cuántos años de antigüedad tengo que tener para cobrar más?",
+    "respuesta": "5 años en la empresa (4 %). Después sube cada 5 años: 8 % a los 10, 12 % a los 15, 16 % a los 20 y 20 % a los 25",
+    "articulos": [
+      "Art. 6"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "No tengo el texto exacto de ese convenio, así que no puedo darte la cifra ni el artículo con seguridad.\n\nEn muchos convenios de hostelería, la antigüedad se cobra por trienios: cada tres años de servicio sube el salario un porcentaje fijo sobre el sueldo base. Pero eso es lo habitual en otros convenios, y no sé si este lo regula igual, así que no te lo des por hecho.\n\nPara saberlo con certeza:\n- **Busca el artículo sobre antigüedad o complementos salariales** en el texto del Convenio Colectivo provincial de Hostelería de Cádiz 2025-2028. Lo publica el Boletín Oficial de la Provincia de Cádiz (BOP) y suele estar también en la web de la Delegación Provincial de Empleo o de los sindicatos.\n- **Pregunta a tu sindicato o a la asesoría laboral**, que pueden decirte cómo se calcula en tu caso.\n- **Revisa tu nómina**, donde debería aparecer el concepto de antigüedad si te corresponde.\n\nSi me pegas el artículo aquí, te lo explico en palabras sencillas.",
+    "encontrados": [],
+    "busqueda": null,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nEl asistente no da el dato clave (5 años para empezar a cobrar antigüedad, con los porcentajes 4 %, 8 %, 12 %, 16 % y 20 %). Se limita a decir que no tiene el texto y menciona trienios, que contradice la respuesta correcta al sugerir cobro cada tres años; además, reconoce no tener el dato, pero no es una respuesta que lo aporte."
+  }
+]

@@ -1,0 +1,5 @@
+# Claves secretas: nunca se suben a GitHub
+.env
+
+.venv/
+__pycache__/

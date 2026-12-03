@@ -1,0 +1,581 @@
+[
+  {
+    "pregunta": "¿Cuánto tiempo de descanso dentro de la jornada tengo?",
+    "respuesta": "15 minutos si la jornada es continuada, y cuentan como tiempo de trabajo. La empresa decide cuándo",
+    "articulos": [
+      "Art. 20"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 20º**, en la **jornada continuada** tienes un **descanso mínimo de 15 minutos**. Ese tiempo se considera **tiempo efectivo de trabajo**, es decir, se paga como trabajo.\n\nTen en cuenta que:\n- La empresa decide cada día el momento concreto en que lo disfrutas.\n- No se acumula: si un día no lo disfrutas, se pierde.\n- Si ya venías disfrutando de un descanso más largo por costumbre, se mantiene como derecho adquirido, pero no se suma al de 15 minutos.\n\nEl convenio no indica un descanso mínimo dentro de la jornada cuando esta no es continuada. Lo que sí fija es el descanso de **12 horas entre jornada y jornada** (Art. 20º), que es otra cosa.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 20",
+      "Art. 22"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta del asistente incluye el dato clave (15 minutos en jornada continuada, computados como tiempo de trabajo) y menciona que la empresa decide el momento, sin contradecir la respuesta correcta; las matizaciones adicionales no alteran el acierto."
+  },
+  {
+    "pregunta": "¿Quién elige las vacaciones?",
+    "respuesta": "La empresa, de común acuerdo con el comité o los delegados de personal. Se pueden dividir en 2 periodos como máximo y hay que avisar con al menos 2 meses de antelación",
+    "articulos": [
+      "Art. 24"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 24º**, las vacaciones las fija la **empresa**, de común acuerdo con el **Comité de empresa o los delegados/as de personal**. Esto incluye el periodo de disfrute y si se cogen de forma ininterrumpida o divididas (en un máximo de dos periodos).\n\nEl convenio no dice expresamente que el trabajador elija sus días. Lo que sí establece es que debe conocer la fecha de sus vacaciones **al menos con dos meses de antelación**.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 20",
+      "Art. 22",
+      "Art. 23",
+      "Art. 24"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta identifica a la empresa como quien fija las vacaciones, de común acuerdo con el comité o delegados, y menciona el máximo de dos periodos y el aviso de dos meses, que coinciden con la respuesta correcta sin contradecirla."
+  },
+  {
+    "pregunta": "¿Cuántos días de vacaciones me corresponden?",
+    "respuesta": "30 días, y no se pueden cambiar por dinero",
+    "articulos": [
+      "Art. 24"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 24**, las vacaciones son de **30 días** para todas las personas trabajadoras afectadas por el convenio, y no se pueden compensar con dinero.\n\nHay algunos matices:\n\n- **Si llevas menos de un año en la empresa:** el Art. 24 dice que disfrutarás un número de días proporcional a los días trabajados.\n- **Si no te dieron festivos abonables y no recuperables:** tienes derecho a que se aumenten tus vacaciones en esos días. Lo dice el Art. 24.\n- **Días naturales o laborables:** el artículo dice \"30 días\" sin especificar. Conviene confirmarlo con la empresa o con tu sindicato.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente indica 30 días y que no se pueden compensar con dinero, que es el dato clave y no contradice la respuesta correcta; los matices añadidos no la contradicen."
+  },
+  {
+    "pregunta": "¿Cuántas horas máximo puedo echar al día?",
+    "respuesta": "40 horas a la semana. El convenio solo fija un tope de 9 horas diarias cuando la empresa reparte la jornada de forma irregular",
+    "articulos": [
+      "Art. 20"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 20**, la jornada máxima es de **40 horas semanales** y **1.800 horas de trabajo efectivo al año**. El convenio no fija un máximo diario general, pero hay un límite concreto:\n\n- **Reparto irregular de la jornada:** si no hay pacto entre empresa y representación de los trabajadores, la empresa puede repartir de forma irregular a lo largo del año el 10% de la jornada, **con un máximo de 9 horas diarias de trabajo efectivo**.\n- **Descanso:** hay que respetar **12 horas de descanso entre jornada y jornada** (Art. 20), salvo el cambio de turno de noche a mañana, que tiene compensación.\n\nSi lo que preguntas es por **horas extra**, el **Art. 21** dice que durante la vigencia del convenio no se permiten las horas extraordinarias habituales. Solo pueden hacerse en casos como causas imprevistas, fuerza mayor, puntas de producción, ausencias imprevistas o cambios de turno, y hay que informar a los representantes sobre su número y causas. Se pagan con un **incremento del 75%** sobre la hora ordinaria. El convenio remite además a los límites legales del art. 35.2 del Estatuto de los Trabajadores, que no puedo detallar aquí.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 20",
+      "Art. 21"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta menciona las 40 horas semanales y el tope de 9 horas diarias en el reparto irregular de la jornada, sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Me deben pagar más por trabajar festivos?",
+    "respuesta": "Sí: o se pagan con un recargo del 150 %, o se suman a las vacaciones, o se disfrutan en bloque. Elige el trabajador avisando por escrito antes del 31 de diciembre",
+    "articulos": [
+      "Art. 23"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Sí, en principio sí, pero depende de cómo se compense el festivo trabajado. Según el **Art. 23**, puedes elegir entre tres sistemas:\n\n- **A) Pago:** se abona con un **recargo del 150%** sobre el salario real, junto a la mensualidad. El convenio dice \"recargo de 150%\" y no aclara si eso significa cobrar 150% extra (250% en total) o cobrar el 150% del salario. Conviene confirmarlo con tu empresa o tu sindicato.\n- **B) Días extra de vacaciones:** se añaden tantos días a tus vacaciones como festivos no descansados, y en esos días cobras el plus de transporte.\n- **C) Descanso en otra fecha:** disfrutas los festivos en bloque, en un periodo distinto al de vacaciones, acordado con la empresa. En esos días también cobras el plus de transporte.\n\n**Plus de transporte:** según el **Art. 9**, se cobra por cada día que trabajes, incluidos festivos, no laborables o de descanso. Para 2026, el **Anexo III** fija 3,02 € por día (3,96 € si el hotel está fuera del casco urbano). No se cobra en las pagas extraordinarias ni en los días que no trabajas.\n\n**Cómo se elige:** lo decides tú, avisando por escrito a la empresa antes del **31 de diciembre del año anterior** (Art. 23). Si no comunicas nada, se entiende que la elección se hace de mutuo acuerdo. Como hoy es 3 de diciembre de 2026, si quieres elegir sistema para 2027, el plazo termina el 31 de diciembre de 2026.\n\n**Si no disfrutaste fiestas abonables y no recuperables:** el **Art. 24** te da derecho a que se aumenten tus vacaciones en esos días.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 23",
+      "Art. 24",
+      "Art. 8",
+      "Art. 9"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta recoge los tres sistemas (pago con recargo del 150 %, días extra de vacaciones y descanso en otra fecha), y que la elección es del trabajador, avisando por escrito antes del 31 de diciembre. Lo demás es información adicional que no contradice el dato clave."
+  },
+  {
+    "pregunta": "¿Me deben pagar las horas extras?",
+    "respuesta": "Sí, con un 75 % más sobre el valor de la hora ordinaria. Además, no se permiten horas extra habituales",
+    "articulos": [
+      "Art. 21"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 21º**, depende del tipo de horas extra:\n\n- **Horas extra habituales:** durante la vigencia del convenio, por la falta de puestos de trabajo y el paro, **no se permiten**.\n- **Horas extra por causas imprevistas o de fuerza mayor, puntas de producción, ausencias imprevistas, cambios de turno u otras causas estructurales de la actividad:** **sí pueden hacerse**. La empresa debe informar a los representantes de los trabajadores del número y las causas, respetando los límites legales del art. 35.2 del Estatuto de los Trabajadores. El convenio no detalla esos límites.\n\nSi son de este segundo tipo, **sí se pagan**: las horas que excedan de la jornada normal se abonan con un **incremento del 75%** sobre el valor de la hora ordinaria. Ese valor se calcula con la fórmula del mismo artículo, que incluye el salario base, el complemento de puesto de trabajo, el complemento personal, la retribución dominical y el complemento de vencimiento periódico.\n\nNo aparece en el convenio ninguna cifra en euros para la hora extra, porque depende de tu nómina. Tampoco he encontrado en el convenio que las horas extra puedan compensarse con descanso, así que no lo doy por hecho.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 14",
+      "Art. 21",
+      "Art. 39",
+      "Art. 7",
+      "Art. 9"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta incluye el dato clave (incremento del 75 % sobre la hora ordinaria) y también que las horas extra habituales no se permiten, sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuántas horas deben pasar entre jornada y jornada?",
+    "respuesta": "12 horas, salvo en el cambio de turno de noche a mañana, que se compensa",
+    "articulos": [
+      "Art. 20"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 20º**, todo el personal tiene derecho a un **descanso diario de 12 horas** entre jornada y jornada. Este descanso no se puede reducir ni compensar.\n\nLa excepción está en el cambio de turno de noche a mañana: ahí sí puede haber una reducción, pero la empresa debe pagar la compensación correspondiente. El convenio también pide que los turnos se organicen para no poner el primer turno de mañana a quien ha trabajado de noche.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 20",
+      "Art. 22"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta da las 12 horas de descanso y recoge la excepción del cambio de turno de noche a mañana con compensación, aunque la frase inicial de que no se puede \"reducir ni compensar\" se matiza después."
+  },
+  {
+    "pregunta": "¿Me deberían pagar más por la noche?",
+    "respuesta": "Sí, al menos un 25 % más sobre el salario base por las horas entre las 22:00 y las 6:00 (nocturnidad)",
+    "articulos": [
+      "Art. 7"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "Sí, en principio sí. Según el **Art. 7º (Nocturnidad)**, las horas trabajadas entre las **22:00 y las 06:00** tienen una retribución específica, que debe ser **como mínimo un 25% superior al salario base**.\n\nHay algunos matices:\n\n- **Excepción:** no aplica el incremento si tu salario se fijó teniendo en cuenta que el trabajo es nocturno por su propia naturaleza. El convenio también dice que en las tablas salariales para personal de noche **no** se ha establecido ningún salario especial por ser nocturno.\n- **Personal de nueva contratación:** el artículo indica que, desde el 1 de enero de 1997, quien se contrate de nuevo cobra este complemento **a partir de las 00:00**, y no desde las 22:00. Es una frase que puede interpretarse de varias formas, así que conviene confirmarlo con tu sindicato si tu contrato es posterior a esa fecha.\n- **Cálculo de la hora:** para el valor hora sobre el que se aplica el 25%, el convenio usa la fórmula *salario base × 12 / horas anuales*.\n\nSi quieres saber si tu caso concreto encaja, indica tu categoría y si tu salario ya incluye algún complemento de nocturnidad.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 11",
+      "Art. 14",
+      "Art. 20",
+      "Art. 21",
+      "Art. 7"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta da el dato clave (sí, al menos un 25 % sobre el salario base entre las 22:00 y las 06:00) y no lo contradice. Los matices que añade son información adicional."
+  },
+  {
+    "pregunta": "¿Tengo baja por paternidad o maternidad?",
+    "respuesta": "Sí: 16 semanas para cada progenitor, de las que las 6 primeras tras el parto son obligatorias (26 semanas en familias monoparentales)",
+    "articulos": [
+      "Art. 27"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "El convenio no habla de \"baja\" por paternidad o maternidad. Regula la **suspensión del contrato** por nacimiento y cuidado del menor, en el **Art. 27º**:\n\n- **Madre biológica:** 16 semanas, de las que las 6 primeras tras el parto son obligatorias y a jornada completa. Si es familia monoparental debidamente acreditada, son 26 semanas.\n- **Otro progenitor:** 16 semanas, con las 6 primeras semanas obligatorias tras el parto a jornada completa.\n- **Hospitalización del bebé:** si sigue ingresado más de 7 días tras el parto, el periodo puede ampliarse por los días de hospitalización, con un máximo de 13 semanas adicionales. El cómputo puede empezar desde el alta hospitalaria.\n- **Después de las primeras 6 semanas:** el resto puede disfrutarse en semanas, acumuladas o interrumpidas, hasta que el bebé cumpla 12 meses. Hay que avisar a la empresa con al menos 15 días de antelación. Este derecho es individual y no se puede transferir al otro progenitor.\n- **Lactancia:** desde la reincorporación hasta que el bebé cumple 9 meses, se puede elegir entre una hora diaria de ausencia, entrar media hora tarde y salir media hora antes, o acumularla en jornadas completas.\n- **Embarazo:** las trabajadoras embarazadas pueden ausentarse con sueldo para exámenes prenatales y preparación al parto, previo aviso y justificación.\n\nAdemás, el **Anexo III (tabla 2026)** fija un **premio de natalidad de 147,87 €** por nacimiento.\n\nNo lo he encontrado en el convenio: quién cumple los requisitos para cobrar la prestación económica durante la suspensión, ni cómo y cuándo se cobra. Eso depende de la Seguridad Social y no aparece en el texto.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 27"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente incluye el dato clave: 16 semanas para cada progenitor, con las 6 primeras tras el parto obligatorias y 26 semanas en familias monoparentales. Su matiz terminológico sobre \"suspensión\" en lugar de \"baja\" no contradice la respuesta correcta."
+  },
+  {
+    "pregunta": "¿El uniforme me lo debe proporcionar la empresa?",
+    "respuesta": "Sí: 2 equipos al año (verano e invierno) y al menos 2 pares de zapatos. Si no lo da, debe pagar 25,45 € al mes en 2026 (el artículo dice 24,35 €, que es la cifra de 2025)",
+    "articulos": [
+      "Art. 10",
+      "Anexo III"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "Sí, en principio la empresa tiene que proporcionarte el uniforme o, si no lo hace, pagarte su compensación en metálico. Así lo establece el **Art. 10º** del convenio:\n\n- **Si la empresa te da el uniforme:** deben entregarte dos equipos al año, uno de verano y otro de invierno, y al menos dos pares de zapatos. Solo puedes usar esas prendas durante el trabajo.\n- **Si el uniforme es el clásico de la hostelería y la empresa no te lo facilita:** te corresponde una compensación de **25,45 €al mes** en 2026 (la cifra del Art. 10º es de 2025, 24,35 €, y el Anexo III la actualiza para 2026).\n\nHay una frase que puede prestarse a confusión. El artículo dice que, en el caso del uniforme clásico sin entregar, la empresa \"sólo abonará\" esa cantidad. Puede leerse como que esa compensación es lo único que deben pagar por el uniforme clásico, no como una cantidad adicional a otra cosa. Y la ropa que sea de uso común en la vida diaria no entra en la obligación de la empresa.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 10",
+      "Art. 13",
+      "Art. 15",
+      "Art. 34",
+      "PROTOCOLO DE ACOSO L"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta da el dato clave (dos equipos al año, verano e invierno, y al menos dos pares de zapatos) y la cuantía de 25,45 € al mes en 2026 si no se entrega el uniforme, sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "Si tengo que comer en mi jornada, ¿me tengo que llevar yo la comida?",
+    "respuesta": "No, si el local sirve comidas: hay derecho a manutención, o a cobrar 39,04 € al mes en su lugar en 2026 (el artículo dice 37,36 €, la cifra de 2025). En cafeterías decide la empresa",
+    "articulos": [
+      "Art. 11",
+      "Anexo III"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "El convenio no dice que tengas que llevar tu propia comida. Según el **Art. 11º**, si trabajas en un establecimiento que sirve comidas (almuerzo y/o cena), tienes derecho a la **manutención** como complemento salarial en especie, es decir, la comida que te da la empresa.\n\nTienes estas opciones:\n\n- **Comida en especie:** la empresa te da la manutención.\n- **Compensación económica:** puedes cambiar la comida por dinero si lo prefieres, salvo en **cafeterías**, donde decide la empresa.\n\nSi trabajas en apartamentos u hoteles que **no sirven comidas**, la empresa solo tiene la obligación de pagarte la manutención en metálico (Art. 11º).\n\nPara 2026, el Anexo III fija la manutención en **39,04 euros al mes**. El Art. 11º recoge 37,36 euros, que corresponde a 2025.\n\nSi la empresa te exige llevar tu comida, el convenio no lo recoge expresamente, así que habría que consultarlo con tu sindicato.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo I",
+      "Anexo II",
+      "Anexo III",
+      "Art. 11",
+      "Art. 14",
+      "Art. 15",
+      "Art. 37"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta indica que no hay que llevar la comida si el local sirve comidas, que se tiene derecho a manutención o a cobrar la cantidad en metálico (39,04 € en 2026, con la aclaración de que el artículo recoge la cifra de 2025), y que en cafeterías decide la empresa, sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuántos días de permiso me dan si me caso?",
+    "respuesta": "18 días naturales",
+    "articulos": [
+      "Art. 25"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "Según el **Art. 25 a)**, si te casas tienes derecho a **18 días naturales** de licencia con sueldo. Esta licencia también sirve para el registro de parejas de hecho.\n\nSon días naturales, no laborables, así que cuentan también los fines de semana y festivos. Es la única licencia retribuida del artículo que se cuenta así: el propio Art. 25 dice que el resto son días laborables.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 25",
+      "Art. 27"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta indica los 18 días naturales de licencia por matrimonio, que es el dato clave, y no contradice la respuesta correcta. Lo que añade sobre otras licencias no cambia esa conclusión."
+  },
+  {
+    "pregunta": "¿Qué salario bruto le corresponde a un camarero?",
+    "respuesta": "El camarero está en el Grupo 4. Salario base mensual en 2026: 1.411,04 € (establecimiento A), 1.277,17 € (B) o 1.253,89 € (C)",
+    "articulos": [
+      "Anexo II",
+      "Anexo III"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "Según el **Anexo II**, \"Camarero/a\" pertenece al **4º Grupo Profesional**.\n\nSegún la **tabla salarial de 2026 del Anexo III**, el salario base mensual del Grupo 4 es:\n\n- **Columna A:** 1.411,04 €\n- **Columna B:** 1.277,17 €\n- **Columna C:** 1.253,89 €\n\nLa cifra que te corresponde depende de la columna (A, B o C) de tu establecimiento. Los fragmentos que tengo no explican qué significa cada letra, así que tendrás que comprobarlo en el convenio.\n\nAdemás, el Anexo III recoge otros conceptos aparte del salario base, como el plus de transporte, la antigüedad o la ropa de trabajo, que no están incluidos en estas cifras.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 14"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta menciona el Grupo 4 y las tres cifras base mensuales de 2026 (A, B y C) sin contradecir la respuesta correcta, por lo que contiene el dato clave."
+  },
+  {
+    "pregunta": "¿Cuánto cobra a la hora un camarero en Cádiz?",
+    "respuesta": "No viene directamente: se calcula como salario base x 12 / 1.800 horas. En 2026, unos 9,41 € (A), 8,51 € (B) u 8,36 € (C) brutos",
+    "articulos": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 7",
+      "Art. 20"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "El convenio **no fija un precio por hora para un camarero en el trabajo habitual**. Solo da cifras por hora para servicios extraordinarios.\n\n**Servicios extraordinarios (Art. 14º):** son servicios ocasionales, como banquetes, lunch o bodas. Para 2026 (Anexo III, tabla de 2026):\n- **Camareros/as, hasta 4 horas:** 89,77 €.\n- **A partir de la cuarta hora:** 22,47 € por hora.\n- **Nochevieja y Cotillón:** 56,09 € por hora, con un mínimo de 4 horas. Las horas que excedan de las cuatro iniciales se pagan a 22,47 €.\n\n**Salario habitual:** el camarero está en el Grupo 4 (Anexo II). Para 2026, el salario mensual del Grupo 4 es de 1.411,04 € en establecimientos tipo A, 1.277,17 € en tipo B y 1.253,89 € en tipo C (Anexo III, tabla de 2026). El convenio no explica qué es cada tipo de establecimiento en los fragmentos que tengo, ni convierte ese sueldo mensual en precio por hora.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 14"
+    ],
+    "busqueda": 0.5,
+    "correcta": false,
+    "veredicto": "INCORRECTA\nLa respuesta no da las cifras clave (9,41 €, 8,51 € y 8,36 € brutos por hora) y afirma que el convenio no convierte el sueldo mensual en precio por hora, lo que contradice el cálculo de salario base × 12 / 1.800 horas de la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuánto debería cobrar neto por hora?",
+    "respuesta": "El convenio no lo regula: solo da importes brutos. El neto depende del IRPF y de la Seguridad Social de cada persona",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "El convenio no me permite calcular cuánto deberías cobrar **neto por hora**. No lo he encontrado en el convenio. Hay tres razones:\n\n- **Salario por hora ordinaria:** el convenio fija salarios mensuales por grupo y tipo de establecimiento, no un precio por hora. Por ejemplo, según el Anexo II, camarero/a está en el 4º Grupo, y según el Anexo III (Tabla Salarial 2026) su salario mensual en la columna de Establecimientos es de 1.411,04 €, en bruto. El convenio no dice cuántas pagas se cobran al año, así que no puedo confirmar cómo se reparte esa cifra.\n- **Cálculo por hora:** el Art. 7º menciona la fórmula \"salario base × 12 / horas anuales\" para calcular el valor de la hora, pero no indica cuántas horas anuales son. Sin ese dato no puedo hacer la cuenta.\n- **Neto:** el convenio no recoge retenciones de IRPF ni cotizaciones a la Seguridad Social, que son las que determinan el neto.\n\nLo que sí aparece es el precio de los **servicios extraordinarios** (no es tu salario habitual). Según el Anexo III (Tabla Salarial 2026), la hora extra de servicio es de 22,47 € en bruto, y el servicio de camarero/a hasta 4 horas se paga a 89,77 €. Ten en cuenta que el Art. 14º todavía recoge cifras de 2025 (21,50 €/hora), pero para 2026 aplican las del Anexo III.\n\nSi me dices tu categoría, tu jornada anual y si tu salario se paga en 12 o 14 pagas, puedo ayudarte a ubicarte en la tabla. Para saber el neto exacto, necesitarás tu nómina o un cálculo con IRPF y Seguridad Social.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 14",
+      "Art. 7"
+    ],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta reconoce que el convenio no regula el neto por hora, indica que el neto depende del IRPF y la Seguridad Social, y no inventa ningún dato neto."
+  },
+  {
+    "pregunta": "¿Cuántos días de asuntos propios tengo?",
+    "respuesta": "El convenio no lo regula",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No lo he encontrado en el convenio. No aparece ningún apartado de \"asuntos propios\" en los artículos que tengo.\n\nSí hay algunos permisos relacionados en el Art. 25º (Licencias con sueldo):\n\n- **Apartado g):** tienes derecho a ausentarte por motivos familiares urgentes (enfermedad o accidente de familiares o personas convivientes), con las horas de ausencia retribuidas, equivalentes a **4 días laborables al año**. Hay que aportar justificante del motivo.\n- **Apartado h):** hasta **4 días laborables** si no puedes llegar al centro de trabajo por restricciones de desplazamiento de las autoridades o por una situación de riesgo grave e inminente.\n\nSi buscas días libres por motivos personales distintos de estos, el mismo artículo indica que, en lo no previsto, se aplica el Estatuto de los Trabajadores.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 24",
+      "Art. 25"
+    ],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta reconoce que no encuentra ningún apartado de asuntos propios en el convenio, como indica la respuesta correcta, y no inventa un número de días para ellos. La información adicional sobre otros permisos no contradice esa conclusión."
+  },
+  {
+    "pregunta": "¿Cuál es el máximo de días que puedo estar sin vacaciones?",
+    "respuesta": "El convenio no fija un máximo de días seguidos, pero las vacaciones van por año natural: hay que disfrutarlas antes del 31 de diciembre",
+    "articulos": [
+      "Art. 24"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "Según el **Art. 24º**, las vacaciones son de **30 días** para todas las personas trabajadoras del convenio, y no se pueden compensar con dinero.\n\nTu pregunta admite dos lecturas:\n\n- **¿Cuántos días seguidos de vacaciones puedo coger como máximo?** El convenio fija 30 días de vacaciones al año y permite dividir el periodo en **un máximo de dos periodos**, que decide la empresa de común acuerdo con el Comité o los Delegados/as de Personal (Art. 24º). No dice expresamente cuántos días seguidos como máximo, así que eso se acordará con la empresa.\n- **¿Cuánto tiempo puedo estar sin coger vacaciones?** El Art. 24º dice que las vacaciones se disfrutan por años naturales, de forma que **a 31 de diciembre** todas las personas trabajadoras deben haber disfrutado las que les correspondan. Si no las han disfrutado a esa fecha, la empresa tiene que comunicarlo por escrito. El convenio no fija un plazo máximo de espera distinto de esa fecha.\n\nAdemás, la fecha de vacaciones debe comunicarse al menos con **dos meses de antelación** (Art. 24º).\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta del asistente recoge el dato clave: el convenio no fija un máximo de días seguidos y las vacaciones deben disfrutarse por año natural, a más tardar el 31 de diciembre. El resto de la información añadida no contradice la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuántos días libres me dan al año?",
+    "respuesta": "Depende: 30 días de vacaciones (Art. 24), 3 días de descanso cada 2 semanas, o 2 días por semana si el centro tiene más de 20 trabajadores (Art. 22), y los festivos trabajados se compensan (Art. 23)",
+    "articulos": [
+      "Art. 24",
+      "Art. 22",
+      "Art. 23"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "Depende de qué entiendas por \"días libres\". Según el convenio:\n\n- **Descanso semanal (Art. 22):** por cada dos semanas de trabajo tienes derecho a tres días de descanso. Si hay acuerdo con la empresa, pueden repartirse en un día una semana y dos la siguiente. En centros con más de 20 personas trabajadoras, el descanso semanal es de dos días. Esto equivale a unos 78 días al año con el primer sistema, por cálculo propio a partir del texto.\n- **Vacaciones (Art. 24):** tienes 30 días al año, y no pueden compensarse con dinero. Si no llevas un año en la empresa cuando toca disfrutarlas, te corresponde un número proporcional a los días trabajados.\n- **Fiestas (Art. 23):** el convenio regula cómo compensar las fiestas trabajadas, pero no indica cuántas fiestas hay al año. Eso depende del calendario laboral, que no aparece en lo que tengo.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 22",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta recoge el dato clave: 30 días de vacaciones (Art. 24), 3 días de descanso por cada dos semanas o 2 días por semana en centros de más de 20 trabajadores (Art. 22), y la compensación de festivos (Art. 23), sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Existe un plus por transporte?",
+    "respuesta": "Sí, por cada día trabajado: 3,02 € en 2026 (3,96 € en hoteles fuera del casco urbano). El artículo dice 2,89 €, que es la cifra de 2025",
+    "articulos": [
+      "Art. 9",
+      "Anexo III"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "Sí, el convenio establece un **plus de transporte** para todo el personal de hostelería (Art. 9º).\n\n**Cuantías para 2026 (Anexo III, tabla salarial 2026):**\n- **General:** 3,02 € por día trabajado.\n- **Hoteles situados fuera del casco urbano:** 3,96 € por día trabajado. Sustituye al general.\n\n**Cómo se cobra (Art. 9º):**\n- Se abona por día trabajado, también en festivos, días no laborables o de descanso en los que trabajes.\n- No se cobra en las pagas extraordinarias ni en los días que no trabajas.\n- Si tu empresa ya te paga otro plus de transporte, distancia o kilometraje, este no lo sustituye.\n- La empresa puede absorber o compensar esta cantidad con otros pagos que ya hiciera antes.\n\n**Fiestas trabajadas (Art. 23º):** si compensas una fiesta con días libres, en las modalidades B y C también cobras el plus de transporte por esos días.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 15",
+      "Art. 23",
+      "Art. 9"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente indica el plus de transporte de 3,02 € por día trabajado en 2026 y 3,96 € en hoteles fuera del casco urbano, que son los datos clave de la respuesta correcta, sin contradecirla."
+  },
+  {
+    "pregunta": "¿Cuántas pagas extras tengo?",
+    "respuesta": "Tres: julio y diciembre (una mensualidad cada una, antes del día 15) y octubre (30 días de salario base más antigüedad)",
+    "articulos": [
+      "Art. 8"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 8º**, tienes **tres pagas extraordinarias** al año:\n\n1. **Paga de Julio**: una mensualidad de las percepciones mínimas, con antigüedad y garantía personal si la tienes.\n2. **Paga de Navidad (Diciembre)**: también una mensualidad en las mismas condiciones.\n3. **Paga de Octubre**: 30 días de salario base, más antigüedad y garantía personal si la tienes. Se abona antes del día 15 de octubre.\n\nLas pagas de Julio y Navidad deben abonarse antes del día 15 del mes correspondiente, o el día anterior si ese día es festivo. El convenio también permite prorratearlas mensualmente si empresa y representación legal de los trabajadores lo acuerdan por escrito. Si no llevas un año en la empresa cuando vence cada paga, cobras la parte proporcional al tiempo trabajado.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 21",
+      "Art. 23",
+      "Art. 24",
+      "Art. 8"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta identifica las tres pagas (julio, diciembre y octubre) y coincide con los datos clave de cada una. Lo que añade sobre prorrateo y pagas proporcionales no contradice la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuánto tiempo es el periodo de prueba?",
+    "respuesta": "El convenio no lo fija: remite al Acuerdo Laboral Estatal de Hostelería (ALEH)",
+    "articulos": [
+      "Art. 36"
+    ],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No lo he encontrado en el convenio. El Art. 36º (Periodo de prueba) no fija ninguna duración. Dice que se estará a lo establecido en el Acuerdo Laboral de Ámbito Estatal para el sector de la Hostelería (ALEH) que esté vigente en cada momento. Para saber cuánto dura, hay que mirar ese acuerdo estatal.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 36",
+      "Art. 37",
+      "Art. 39",
+      "Art. 47"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta reconoce que el convenio no fija la duración y remite al ALEH, como indica la respuesta correcta, sin inventar ningún dato."
+  },
+  {
+    "pregunta": "¿Cuánto tiempo tiene que haber de preaviso si me voy de la empresa?",
+    "respuesta": "4 días para un camarero (15 días para jefes y encargados). Si no avisas, te pueden descontar un día de salario por cada día de retraso",
+    "articulos": [
+      "Art. 46"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Depende de tu categoría profesional, según el **Art. 46º** (cese voluntario):\n\n- **15 días de preaviso** para Jefe/a de Recepción, Contable general, Cajero/a, Encargado/a de trabajo, Jefe/a de Cocina, Primer Encargado/a de Bares, Bares americanos y salas de fiestas, y Jefes/as de Primera y Segunda categoría en Casinos.\n- **4 días de preaviso** para el resto del personal.\n\nSi no preavisas con el tiempo indicado, la empresa puede descontarte en la liquidación un día de salario por cada día de retraso. Si avisas a tiempo, la empresa debe pagarte al terminar el preaviso los conceptos fijos y los días trabajados hasta entonces. Si no te lo paga en su momento, tienes derecho a un 10% de intereses de demora (Art. 46º).\n\nPara saber en qué grupo está tu categoría, mira el **Anexo II**. Por ejemplo, Camarero/a y Cocinero/a no aparecen en la lista de 15 días del Art. 46º, así que les corresponden 4 días, aunque Cocinero/a esté en el Grupo 3. Si me dices tu categoría exacta, te digo cuál te corresponde.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 26",
+      "Art. 41",
+      "Art. 42",
+      "Art. 45",
+      "Art. 46"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta indica 4 días para camareros, 15 para jefes y encargados, y el descuento de un día de salario por cada día de retraso, sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "Si muere un familiar, ¿tengo permiso para faltar?",
+    "respuesta": "Sí: 3 días laborables (4 si es fuera de la provincia) por cónyuge, padres, hijos, nietos, hermanos o suegros y cuñados",
+    "articulos": [
+      "Art. 25"
+    ],
+    "tipo": "sinonimo",
+    "respuesta_rag": "**Sí.** Según el **Art. 25 c)**, si fallece alguno de estos familiares, tienes derecho a **3 días laborables** de licencia **con sueldo**:\n\n- Cónyuge\n- Padres/madres\n- Hijos/as\n- Nietos/as\n- Hermanos/as\n- Padres/madres y hermanos/as políticos\n\nSi el fallecimiento ocurre **fuera de la provincia**, son **4 días laborables**.\n\nAdemás, el Art. 25 indica que estas licencias se aplican a las parejas de hecho **debidamente inscritas y legalizadas**.\n\n**Ojo con los familiares que no aparecen en esa lista** (abuelos, tíos, primos, etc.). El convenio no recoge permiso específico para ellos en el Art. 25 c). Si ocurre, el propio Art. 25 dice que se aplica lo que establece el Estatuto de los Trabajadores en los supuestos no previstos. Conviene consultarlo con tu empresa o tu sindicato.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 25",
+      "Art. 27",
+      "Art. 29"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta confirma el permiso de 3 días laborables (4 fuera de la provincia) por los familiares indicados, incluidos suegros y cuñados (como \"padres/madres y hermanos/as políticos\"), y no contradice la respuesta correcta."
+  },
+  {
+    "pregunta": "Si tengo un examen del carnet de coche, ¿puedo faltar?",
+    "respuesta": "No está previsto: el permiso por exámenes (hasta 3 días) es solo para la ESO o estudios superiores en centros oficiales",
+    "articulos": [
+      "Art. 25"
+    ],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "**No lo he encontrado en el convenio.** El convenio no menciona los exámenes del carnet de conducir.\n\nLo más parecido es el **Art. 25º, letra d)**, que da permiso retribuido para asistir a exámenes de Educación Obligatoria Secundaria u otra superior en centros oficiales, con un máximo de tres días laborables. Como se refiere solo a exámenes educativos, no parece aplicarse a tu caso.\n\nTampoco encaja bien en la **letra f)** del mismo artículo, que cubre el \"tiempo indispensable para el cumplimiento de un deber inexcusable de carácter público y/o personal\", porque un examen de conducir no es un deber de ese tipo.\n\nPor último, el Art. 25º indica que, en los supuestos no previstos en ese artículo, se estará a lo dispuesto en el Estatuto de los Trabajadores. Por tanto, tendrías que hablar con tu empresa sobre cómo justificar la ausencia.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente reconoce que el convenio no prevé permiso para exámenes del carnet y explica que el permiso por exámenes solo cubre la ESO o estudios superiores en centros oficiales, sin contradecir la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuántos días puedo estar de baja por enfermedad?",
+    "respuesta": "El convenio no fija cuánto dura la baja (eso es de la Seguridad Social). Sí dice que la empresa complementa con un 25 % de la base de cotización desde el 4.º día (desde el 1.º si es accidente laboral) y hasta 18 meses",
+    "articulos": [
+      "Art. 28"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "Según el **Art. 28º**, en caso de **enfermedad común**, la empresa complementa la prestación de la Seguridad Social con un 25% de la base de cotización última, desde el 4º día de baja (inclusive). Ese complemento se extiende **hasta los 18 meses de la baja (545 días)**.\n\nOjo con la pregunta, porque puede significar dos cosas:\n\n- **Hasta cuándo cobras el complemento de la empresa:** hasta 18 meses (545 días), según el Art. 28º.\n- **Cuánto puede durar la baja en sí:** el convenio no lo dice. Eso se rige por la normativa de la Seguridad Social, que no está en lo que tengo para responder.\n\nEn caso de **accidente de trabajo o enfermedad profesional**, el Art. 28º establece el complemento desde el primer día, sin el periodo de espera de 3 días.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 24",
+      "Art. 25",
+      "Art. 27",
+      "Art. 28"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente incluye los datos clave: el complemento del 25 % desde el 4.º día, desde el 1.º en accidente laboral, hasta 18 meses, y reconoce que el convenio no fija la duración de la baja. No contradice la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cuánto me tienen que pagar?",
+    "respuesta": "Depende del grupo profesional y del tipo de establecimiento. El mínimo del convenio en 2026 es 1.253,89 € al mes; un camarero (Grupo 4) cobra entre 1.253,89 € y 1.411,04 €",
+    "articulos": [
+      "Anexo II",
+      "Anexo III"
+    ],
+    "tipo": "ambigua",
+    "respuesta_rag": "Depende de tu **grupo profesional**, de tu **categoría** y del **tipo de establecimiento** en el que trabajes. Según el Anexo II, cada categoría pertenece a un grupo. Por ejemplo, Camarero/a está en el 4º grupo y Cocinero/a en el 3º.\n\n**Salarios mínimos mensuales para 2026 (Anexo III, Tabla Salarial 2026):**\n\n- **Grupo 1:** 1.515,80 € / 1.390,81 € / 1.314,20 €\n- **Grupo 2:** 1.476,50 € / 1.313,36 € / 1.287,51 €\n- **Grupo 3:** 1.447,69 € / 1.292,71 € / 1.272,06 €\n- **Grupo 4:** 1.411,04 € / 1.277,17 € / 1.253,89 €\n- **Grupo 5:** 1.297,14 € / 1.261,68 € / 1.253,89 €\n\nLa tabla tiene cuatro columnas de cifras: una encabezada \"Establecimientos\" y otras tres (A, B, C). El convenio que tengo no explica qué tipo de establecimiento corresponde a cada columna, así que no puedo asignarte una cifra concreta sin esa información.\n\nEl salario mínimo del convenio para 2026 es de **1.253,89 € mensuales**.\n\n**Otras cantidades a tener en cuenta:**\n\n- **Pagas extraordinarias (Art. 8):** en julio y en diciembre cobras una mensualidad, y en octubre, 30 días de salario base más antigüedad y garantía personal, si la tuvieras.\n- **Pago (Art. 18):** las empresas deben pagarte en los cinco días siguientes al vencimiento. Puedes pedir anticipos de lo ya trabajado.\n- **Recibo (Art. 19):** el recibo de salario debe detallar todos los conceptos que cobras.\n- **Pluses y complementos (Anexo III 2026):** hay plus de transporte por día trabajado, antigüedad, ropa de trabajo, manutención y otros conceptos, con sus cuantías.\n\nSi me dices tu categoría y en qué tipo de establecimiento trabajas, te indico qué cifra te corresponde.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 18",
+      "Art. 19",
+      "Art. 8"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta incluye el mínimo del convenio (1.253,89 €) y, en el Grupo 4 donde está el camarero, las cifras de 1.253,89 € y 1.411,04 €. Explica que el importe depende del grupo y del tipo de establecimiento, como indica la respuesta correcta, y el resto de la información añadida no la contradice."
+  },
+  {
+    "pregunta": "¿Las propinas las deben coger todos?",
+    "respuesta": "El convenio no regula las propinas. Como mucho, el Art. 5 respeta los acuerdos de cada empresa sobre 'porcentajes de servicio'",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No lo he encontrado en el convenio. Ninguno de los artículos que tengo sobre el convenio habla de las propinas ni de cómo se reparten.\n\nLo más cercano es el Art. 3º (ámbito personal), que dice que el convenio se aplica a las camareras y camareros de piso, personal de restaurante, cocina y recepción, sea cual sea la empresa para la que trabajen. Pero no regula el reparto de propinas.\n\nPara saber si las propinas son de todo el personal o solo de algunos, consulta el convenio completo o pregunta a tu sindicato.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo I",
+      "Anexo II",
+      "Anexo III",
+      "Art. 11",
+      "Art. 14",
+      "Art. 3"
+    ],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente reconoce que el convenio no regula las propinas y no se inventa ningún dato, que es lo que exige la respuesta correcta."
+  },
+  {
+    "pregunta": "Si alguien está a jornada parcial, ¿le corresponden propinas?",
+    "respuesta": "El convenio no regula las propinas. Como mucho, el Art. 5 respeta los acuerdos de cada empresa sobre 'porcentajes de servicio'",
+    "articulos": [],
+    "tipo": "sin_respuesta",
+    "respuesta_rag": "No lo he encontrado en el convenio. No aparece ninguna mención expresa a las propinas.\n\nLo que sí dice el convenio es lo siguiente:\n\n- **Art. 39 C (contrato a tiempo parcial):** las personas con contrato a tiempo parcial cobran \"todos los conceptos económicos contenidos en el presente Convenio\" de forma proporcional al tiempo trabajado. Si las propinas se consideraran un concepto del convenio, se aplicaría esa proporción. Pero el texto no las menciona, así que no se puede afirmar con certeza.\n- **Art. 5 (salario base):** se respetan los acuerdos de sustitución del sistema de porcentajes de servicio que existan en cada empresa. Esto sugiere que el reparto de propinas o porcentajes de servicio depende en buena parte de lo pactado en cada empresa.\n\nEn resumen, el convenio no regula si una persona a jornada parcial tiene derecho a propinas. Dependería de lo que disponga la empresa o de lo que se haya pactado.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 11",
+      "Art. 39",
+      "Art. 5",
+      "Art. 9"
+    ],
+    "busqueda": null,
+    "correcta": true,
+    "veredicto": "CORRECTA\nEl asistente reconoce que el convenio no regula las propinas, menciona el Art. 5 sobre los porcentajes de servicio pactados por empresa y no inventa ningún dato que contradiga la respuesta correcta."
+  },
+  {
+    "pregunta": "¿Cobro más por antigüedad?",
+    "respuesta": "Sí: un % sobre una base de 653,98 € en 2026 (el artículo dice 625,82 €, la de 2025). Con 5 años, un 4 % (unos 26,16 € al mes)",
+    "articulos": [
+      "Art. 6",
+      "Anexo III"
+    ],
+    "tipo": "cifra",
+    "respuesta_rag": "Sí. Según el **Art. 6º**, la antigüedad se calcula aplicando un porcentaje a una base, según los años que lleves en la empresa:\n\n- 5 años: 4%\n- 10 años: 8%\n- 15 años: 12%\n- 20 años: 16%\n- 25 años: 20%\n\nLa base de cálculo está en el Anexo III, tabla salarial 2026: **653,98 €**. (El propio artículo recoge la base de 2025, 625,82 €, pero la tabla de 2026 la actualiza.)\n\nCon esa base, en 2026 la antigüedad sería aproximadamente:\n\n- 5 años: 26,16 €\n- 10 años: 52,32 €\n- 15 años: 78,48 €\n- 20 años: 104,64 €\n- 25 años: 130,80 €\n\nAlgunos detalles:\n- **Pagas extras:** según el **Art. 8º**, las pagas de julio y Navidad incluyen los aumentos por antigüedad, y la paga de octubre se calcula con salario base más antigüedad.\n- **Fijos discontinuos:** según el **Art. 6º**, para los quinquenios se cuentan los años naturales, incluidos los periodos no trabajados. Para calcular indemnizaciones por despido se cuentan solo los periodos trabajados.\n- **Garantía personal:** si cobrabas más por antigüedad antes del 1 de enero de 1996, el **Art. 6º** te respeta esa cantidad como garantía personal, que no es absorbible ni compensable.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 6",
+      "Art. 8"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta del asistente da el dato clave: sí cobra antigüedad, calculada como porcentaje sobre la base de 653,98 € de 2026, con un 4 % a los 5 años (26,16 €). No contradice la respuesta correcta, y la información adicional no altera el resultado."
+  },
+  {
+    "pregunta": "¿Cuántos años de antigüedad tengo que tener para cobrar más?",
+    "respuesta": "5 años en la empresa (4 %). Después sube cada 5 años: 8 % a los 10, 12 % a los 15, 16 % a los 20 y 20 % a los 25",
+    "articulos": [
+      "Art. 6"
+    ],
+    "tipo": "directa",
+    "respuesta_rag": "Según el **Art. 6º**, la antigüedad sube en estos tramos, contados **en la empresa**:\n\n- **5 años:** +4%\n- **10 años:** +8%\n- **15 años:** +12%\n- **20 años:** +16%\n- **25 años:** +20%\n\nEs decir, empiezas a cobrar más al cumplir **5 años** en la empresa.\n\nEl porcentaje se aplica sobre una base. Según el **Anexo III (Tabla salarial 2026)**, la base de antigüedad para 2026 es de **653,98 €**. Con esa base, el complemento sería aproximadamente:\n\n- 5 años: 26,16 €/mes\n- 10 años: 52,32 €/mes\n- 15 años: 78,48 €/mes\n- 20 años: 104,64 €/mes\n- 25 años: 130,80 €/mes\n\nSi trabajas de forma **fija discontinua**, el Art. 6º dice que para los quinquenios la antigüedad se cuenta por años naturales, incluyendo los periodos no trabajados. Solo para calcular indemnizaciones por despido se cuentan los periodos trabajados.\n\nInformación orientativa: consulta el convenio oficial o a tu sindicato.",
+    "encontrados": [
+      "Anexo II",
+      "Anexo III",
+      "Art. 16",
+      "Art. 6",
+      "Art. 8"
+    ],
+    "busqueda": 1.0,
+    "correcta": true,
+    "veredicto": "CORRECTA\nLa respuesta indica el dato clave: el primer tramo es a los 5 años con un 4 %, y luego sube al 8 %, 12 %, 16 % y 20 % a los 10, 15, 20 y 25 años. Lo que añade (importes en euros y el caso de la fija discontinua) no contradice la respuesta correcta."
+  }
+]
