@@ -4,7 +4,7 @@ Asistente que responde dudas laborales sobre el **Convenio Colectivo provincial 
 
 Lo hice porque trabajo de camarero los fines de semana y estas dudas (¿me pagan más por la noche?, ¿cuántos días me dan si me caso?, ¿cuánto preaviso tengo que dar?) salen constantemente en el bar.
 
-**Pruébalo:** [PENDIENTE: enlace de Render]
+**Pruébalo:** https://rag-convenio-hosteleria.onrender.com
 
 > La primera pregunta puede tardar hasta un minuto: el servidor gratuito se duerme si nadie lo usa.
 
