@@ -67,7 +67,7 @@ Pregunta del usuario
 
 - **No hace cálculos:** a "¿cuánto cobra un camarero a la hora?" da el sueldo mensual, pero no lo convierte a precio por hora.
 - **Cada pregunta es independiente:** no recuerda la conversación.
-- **Límite de uso de la demo:** 15 preguntas por visitante y día, y la API de embeddings sin tarjeta permite 3 búsquedas por minuto entre todos los visitantes.
+- **Límite de uso de la demo:** 15 preguntas por visitante y día (y 3 por minuto), y la API de embeddings sin tarjeta permite 3 búsquedas por minuto entre todos los visitantes.
 - Es **orientativo**: no sustituye al convenio oficial ni a un sindicato o asesor laboral.
 
 ## Ejecutarlo en local

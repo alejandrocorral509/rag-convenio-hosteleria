@@ -1,5 +1,6 @@
 """Servidor web: el chat del convenio y la ruta que responde con streaming."""
 
+import time
 from datetime import date
 from pathlib import Path
 
@@ -15,7 +16,21 @@ CARPETA_WEB = Path(__file__).resolve().parent.parent / "web"
 LIMITE_POR_VISITANTE = 15  # Preguntas al día por visitante (por IP)
 LIMITE_DIARIO = 150  # Preguntas al día entre todos
 LARGO_MAXIMO = 300  # Caracteres por pregunta
-USO = {"dia": date.today(), "total": 0, "por_visitante": {}}
+LIMITE_POR_MINUTO = 3  # Preguntas por minuto por visitante: frena a quien lance muchas seguidas
+USO = {"dia": date.today(), "total": 0, "por_visitante": {}, "recientes": {}}
+
+
+def comprobar_ritmo(visitante: str) -> str | None:
+    """Como mucho LIMITE_POR_MINUTO preguntas en los últimos 60 segundos por visitante."""
+    ahora = time.monotonic()
+    # Me quedo solo con las preguntas de este visitante del último minuto
+    recientes = [t for t in USO["recientes"].get(visitante, []) if ahora - t < 60]
+    if len(recientes) >= LIMITE_POR_MINUTO:
+        USO["recientes"][visitante] = recientes
+        return "Vas muy rápido 🙂 Espera un minuto antes de hacer otra pregunta."
+    recientes.append(ahora)
+    USO["recientes"][visitante] = recientes
+    return None
 
 
 def comprobar_limites(visitante: str) -> str | None:
@@ -24,6 +39,12 @@ def comprobar_limites(visitante: str) -> str | None:
         USO["dia"] = date.today()
         USO["total"] = 0
         USO["por_visitante"] = {}
+        USO["recientes"] = {}
+
+    # Primero el ritmo: una pregunta rechazada por ir rápido no gasta del cupo del día
+    aviso = comprobar_ritmo(visitante)
+    if aviso:
+        return aviso
 
     if USO["total"] >= LIMITE_DIARIO:
         return "La demo ha llegado a su límite de preguntas por hoy. Vuelve mañana 🙂"
